@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T21:38:25.250065+00:00",
+  "checked_at": "2026-12-25T01:55:04.157940+00:00",
   "authentication_used": false,
   "x_account_count": 10,
   "facebook_source_count": 10,
@@ -33,7 +33,7 @@
       "handle": "QamarAlbarodi",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
@@ -45,7 +45,7 @@
       "handle": "AmaniBarazi",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
@@ -57,7 +57,7 @@
       "handle": "amirabaniomaya2",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
@@ -81,7 +81,7 @@
       "handle": "kamiliabal19551",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
@@ -93,11 +93,11 @@
       "handle": "YomnaKadi",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
-        "login_or_gate_detected": true,
+        "login_or_gate_detected": false,
         "verified_timeline_fetched": false
       }
     },
@@ -109,7 +109,7 @@
       },
       "facebook": {
         "http_status": 200,
-        "login_or_gate_detected": true,
+        "login_or_gate_detected": false,
         "verified_timeline_fetched": false
       }
     },
@@ -117,7 +117,7 @@
       "handle": "remamuraad",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
