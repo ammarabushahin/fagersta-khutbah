@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T19:45:08.925819+00:00",
+  "checked_at": "2026-12-26T23:08:12.266472+00:00",
   "authentication_used": false,
   "x_account_count": 10,
   "facebook_source_count": 10,
@@ -57,7 +57,7 @@
       "handle": "amirabaniomaya2",
       "x": {
         "ok": false,
-        "http_status": 500
+        "http_status": 404
       },
       "facebook": {
         "http_status": 200,
