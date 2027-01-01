@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T16:08:29.823089+00:00",
+  "checked_at": "2027-01-01T22:19:35.819298+00:00",
   "authentication_used": false,
   "x_account_count": 10,
   "facebook_source_count": 10,
@@ -57,7 +57,7 @@
       "handle": "amirabaniomaya2",
       "x": {
         "ok": false,
-        "http_status": 404
+        "http_status": 500
       },
       "facebook": {
         "http_status": 200,
@@ -69,7 +69,7 @@
       "handle": "NoraRawas",
       "x": {
         "ok": false,
-        "http_status": 404
+        "http_status": 500
       },
       "facebook": {
         "http_status": 200,
@@ -81,7 +81,7 @@
       "handle": "kamiliabal19551",
       "x": {
         "ok": false,
-        "http_status": 404
+        "http_status": 500
       },
       "facebook": {
         "http_status": 200,
@@ -105,7 +105,7 @@
       "handle": "SalmaRashwani",
       "x": {
         "ok": false,
-        "http_status": 404
+        "http_status": 500
       },
       "facebook": {
         "http_status": 200,
@@ -117,7 +117,7 @@
       "handle": "remamuraad",
       "x": {
         "ok": false,
-        "http_status": 404
+        "http_status": 500
       },
       "facebook": {
         "http_status": 200,
